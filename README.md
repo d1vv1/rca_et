@@ -1,5 +1,7 @@
 # Reading Comprehension Assessment via Eye-Tracking (RCA-ET)
 
+> **Note**: This project is currently under work and is in active development.
+
 A multi-modal deep learning framework that predicts a reader's comprehension level based on text and eye-gaze data from the PoTeC (German naturalistic eye-tracking-while-reading) corpus.
 
 ## Project Overview
@@ -103,8 +105,8 @@ python run_experiment.py \
 
 ```
 Text Input → BERT Encoder → Text Embeddings ┐
-                                           ├→ Fusion Layer → Classifier → Output
-Gaze Input → FFN Encoder → Gaze Embeddings ┘
+                                            ├→ Fusion Layer → Classifier → Output
+Gaze Input → FFN Encoder → Gaze Embeddings  ┘
 ```
 
 ### Text-Only Baseline
@@ -238,8 +240,8 @@ The current framework implements binary classification (high/low comprehension).
 
 ```
 Text Input → BERT Encoder → Text Embeddings ┐
-                                           ├→ Fusion Layer → Regression Head → Score [0,1]
-Gaze Input → FFN Encoder → Gaze Embeddings ┘
+                                            ├→ Fusion Layer → Regression Head → Score [0,1]
+Gaze Input → FFN Encoder → Gaze Embeddings  ┘
 ```
 
 #### Implementation Roadmap

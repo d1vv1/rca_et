@@ -23,7 +23,7 @@ This project implements a **multi-modal deep learning framework** that predicts 
 ```
 Text Input → BERT Encoder → Text Embeddings (768D) ┐
                                                    ├→ Fusion Layer → Classifier → Output
-Gaze Input → FFN Encoder → Gaze Embeddings (32D)  ┘
+Gaze Input → FFN Encoder → Gaze Embeddings (32D)   ┘
 ```
 
 ### Model Components
